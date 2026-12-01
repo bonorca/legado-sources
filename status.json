@@ -1,0 +1,18 @@
+{
+  "https://m.wfxs.tw": {
+    "fail_streak": 0,
+    "disabled_by_bot": false,
+    "blocked_streak": 1,
+    "last_blocked": "2026-11-30",
+    "last_block": "搜索：网站拒绝访问（HTTP 403）",
+    "name": "微风小说 wfxs.tw"
+  },
+  "https://www.biquge.tw": {
+    "fail_streak": 0,
+    "disabled_by_bot": false,
+    "blocked_streak": 1,
+    "last_blocked": "2026-11-30",
+    "last_block": "搜索：网站拒绝访问（HTTP 403）",
+    "name": "笔趣阁 biquge.tw"
+  }
+}
