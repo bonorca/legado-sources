@@ -14,14 +14,14 @@ https://cdn.jsdelivr.net/gh/bonorca/legado-sources@main/all.json
 
 <!-- 书源状态 开始（下面的内容由检测自动生成，改了会被覆盖） -->
 
-<details><summary><b>书源状态</b>：<b>15/17 正常</b>，2 个受限（2026-11-30 20:43 UTC-7）</summary>
+<details><summary><b>书源状态</b>：<b>14/17 正常</b>，2 个受限，1 个有问题（2026-12-02 04:43 UTC-7）</summary>
 
-最近一次检测：2026-11-30 20:43（UTC-7）· 每日定时检测 · [运行记录](https://github.com/bonorca/legado-sources/actions/runs/46569652412)
+最近一次检测：2026-12-02 04:43（UTC-7）· 每日定时检测 · [运行记录](https://github.com/bonorca/legado-sources/actions/runs/46872762040)
 
 | 书源 | 搜索 | 详情 | 目录 | 正文 | 发现 | 状态 |
 |---|---|---|---|---|---|---|
-| 笔趣阁 biquge.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限 |
-| 微风小说 wfxs.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限 |
+| 笔趣阁 biquge.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限（连续 2 天） |
+| 微风小说 wfxs.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限（连续 2 天） |
 | 52书库 52shuku.net | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 笔趣阁 biquge78.cc | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 武侠小说网 wuxiayue.com | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
@@ -35,11 +35,14 @@ https://cdn.jsdelivr.net/gh/bonorca/legado-sources@main/all.json
 | 爱下电子书 ixdzs.tw | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 天天看小说 ttks.tw | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 完本小说网 wanbenxs.cc | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
-| 读小说 dxs.tw | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
+| 读小说 dxs.tw | ✅ | ✅ | ✅ | ❌ | ✅ | 有问题（第 1 天） |
 | 101看书 101kks.com | ✅ | ✅ | ✅ | ✅ | ✅ | 正常（经 jina） |
 
 **问题**
 
+- ❌ 读小说 dxs.tw / 正文：第1章 【分球博弈】必死之题？：0 字，开头：
+- ❌ 读小说 dxs.tw / 正文：第275章 【屠灭霓虹】何为有罪？何为无罪？：0 字，开头：
+- ❌ 读小说 dxs.tw / 正文：第549章 【意见征集】关于新书意见征集：0 字，开头：
 - ⚠️ 笔趣阁 biquge.tw / 搜索：网站拒绝访问（HTTP 403）
 - ⚠️ 笔趣阁 biquge.tw / 详情：网站拒绝访问（HTTP 403）
 - ⚠️ 笔趣阁 biquge.tw / 发现：网站拒绝访问（HTTP 403）
@@ -49,17 +52,20 @@ https://cdn.jsdelivr.net/gh/bonorca/legado-sources@main/all.json
 
 **直接访问被挡、改由 r.jina.ai 代取后规则正常的**
 
+- 读小说 dxs.tw：3 个页面
 - 101看书 101kks.com：3 个页面
 
 **自动维护**
 
-- ⚠️ **笔趣阁 biquge.tw** 受限（连续 1 天）：搜索：网站拒绝访问（HTTP 403）
-- ⚠️ **微风小说 wfxs.tw** 受限（连续 1 天）：搜索：网站拒绝访问（HTTP 403）
+- ⚠️ **笔趣阁 biquge.tw** 受限（连续 2 天）：搜索：网站拒绝访问（HTTP 403）
+- ⚠️ **微风小说 wfxs.tw** 受限（连续 2 天）：搜索：网站拒绝访问（HTTP 403）
+- ⚠️ **读小说 dxs.tw**：正文：第1章 【分球博弈】必死之题？：0 字，开头：（第 1 次失败，连续 2 次才停用）
 
 <details><summary>最近 30 天</summary>
 
 | 日期 | 正常 | 受限 | 有问题 |
 |---|---|---|---|
+| 2026-12-02 | 14/17 | 笔趣阁 biquge.tw、微风小说 wfxs.tw | 读小说 dxs.tw |
 | 2026-11-30 | 15/17 | 笔趣阁 biquge.tw、微风小说 wfxs.tw | — |
 | 2026-11-29 | 17/17 | — | — |
 | 2026-11-28 | 15/17 | — | 思兔 sto9.com、101看书 101kks.com |
