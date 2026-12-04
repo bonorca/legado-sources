@@ -2,8 +2,8 @@
   "https://101kks.com": {
     "fail_streak": 0,
     "disabled_by_bot": false,
-    "blocked_streak": 1,
-    "last_blocked": "2026-12-03",
+    "blocked_streak": 2,
+    "last_blocked": "2026-12-04",
     "last_block": "搜索：要在浏览器里人工验证（「Just a moment」）",
     "name": "101看书 101kks.com"
   },
@@ -13,31 +13,38 @@
     "last_fail": "2026-12-02",
     "last_error": "正文：第1章 【分球博弈】必死之题？：0 字，开头：",
     "name": "读小说 dxs.tw",
-    "blocked_streak": 1,
-    "last_blocked": "2026-12-03",
+    "blocked_streak": 2,
+    "last_blocked": "2026-12-04",
     "last_block": "正文：要在浏览器里人工验证（「Just a moment」）"
   },
   "https://m.wfxs.tw": {
     "fail_streak": 0,
     "disabled_by_bot": false,
-    "blocked_streak": 3,
-    "last_blocked": "2026-12-03",
+    "blocked_streak": 4,
+    "last_blocked": "2026-12-04",
     "last_block": "搜索：网站拒绝访问（HTTP 403）",
     "name": "微风小说 wfxs.tw"
+  },
+  "https://sto9.com": {
+    "fail_streak": 1,
+    "disabled_by_bot": false,
+    "last_fail": "2026-12-04",
+    "last_error": "正文：第299章 现在你喊我什么？：正文里没有广告字样（发现 ['最新章节']）",
+    "name": "思兔 sto9.com"
   },
   "https://ttks.tw": {
     "fail_streak": 0,
     "disabled_by_bot": false,
-    "blocked_streak": 1,
-    "last_blocked": "2026-12-03",
+    "blocked_streak": 2,
+    "last_blocked": "2026-12-04",
     "last_block": "搜索：网站拒绝访问（HTTP 403）",
     "name": "天天看小说 ttks.tw"
   },
   "https://www.biquge.tw": {
     "fail_streak": 0,
     "disabled_by_bot": false,
-    "blocked_streak": 3,
-    "last_blocked": "2026-12-03",
+    "blocked_streak": 4,
+    "last_blocked": "2026-12-04",
     "last_block": "搜索：网站拒绝访问（HTTP 403）",
     "name": "笔趣阁 biquge.tw"
   }
