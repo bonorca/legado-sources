@@ -14,18 +14,18 @@ https://cdn.jsdelivr.net/gh/bonorca/legado-sources@main/all.json
 
 <!-- 书源状态 开始（下面的内容由检测自动生成，改了会被覆盖） -->
 
-<details><summary><b>书源状态</b>：<b>13/17 正常</b>，2 个受限，2 个有问题（2026-12-05 14:16 UTC-7）</summary>
+<details><summary><b>书源状态</b>：<b>14/17 正常</b>，2 个受限，1 个有问题（2026-12-06 14:13 UTC-7）</summary>
 
-最近一次检测：2026-12-05 14:16（UTC-7）· 每日定时检测 · [运行记录](https://github.com/bonorca/legado-sources/actions/runs/47569523433)
+最近一次检测：2026-12-06 14:13（UTC-7）· 每日定时检测 · [运行记录](https://github.com/bonorca/legado-sources/actions/runs/47701704813)
 
 | 书源 | 搜索 | 详情 | 目录 | 正文 | 发现 | 状态 |
 |---|---|---|---|---|---|---|
-| 笔趣阁 biquge.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限（连续 5 天） |
-| 微风小说 wfxs.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限（连续 5 天） |
+| 笔趣阁 biquge.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限（连续 6 天） |
+| 微风小说 wfxs.tw | ⚠️ | ⚠️ | — | — | ⚠️ | 受限（连续 6 天） |
 | 52书库 52shuku.net | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 笔趣阁 biquge78.cc | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 武侠小说网 wuxiayue.com | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
-| 思兔 sto9.com | ✅ | ✅ | ✅ | ❌ | ✅ | 已停用 |
+| 思兔 sto9.com | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 格格党 ggd66.com | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 精品小说 jpxs123.top | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
 | 天涯书库 tianyashuku.net | ✅ | ✅ | ✅ | ✅ | ✅ | 正常 |
@@ -40,7 +40,6 @@ https://cdn.jsdelivr.net/gh/bonorca/legado-sources@main/all.json
 
 **问题**
 
-- ❌ 思兔 sto9.com / 正文：第299章 现在你喊我什么？：正文里没有广告字样（发现 ['最新章节']）
 - ❌ 读小说 dxs.tw / 正文：第1章 【分球博弈】必死之题？：0 字，开头：
 - ❌ 读小说 dxs.tw / 正文：第275章 【屠灭霓虹】何为有罪？何为无罪？：0 字，开头：
 - ❌ 读小说 dxs.tw / 正文：第549章 【意见征集】关于新书意见征集：0 字，开头：
@@ -58,15 +57,16 @@ https://cdn.jsdelivr.net/gh/bonorca/legado-sources@main/all.json
 
 **自动维护**
 
-- ⚠️ **笔趣阁 biquge.tw** 受限（连续 5 天）：搜索：网站拒绝访问（HTTP 403）
-- ⚠️ **微风小说 wfxs.tw** 受限（连续 5 天）：搜索：网站拒绝访问（HTTP 403）
-- ⛔ 停用 **思兔 sto9.com**：连续 2 次检测失败（正文：第299章 现在你喊我什么？：正文里没有广告字样（发现 ['最新章节']））
-- ⛔ 停用 **读小说 dxs.tw**：连续 2 次检测失败（正文：第1章 【分球博弈】必死之题？：0 字，开头：）
+- ⚠️ **笔趣阁 biquge.tw** 受限（连续 6 天）：搜索：网站拒绝访问（HTTP 403）
+- ⚠️ **微风小说 wfxs.tw** 受限（连续 6 天）：搜索：网站拒绝访问（HTTP 403）
+- ✅ 恢复启用 **思兔 sto9.com**：检测重新通过
+- ⚠️ **读小说 dxs.tw**：正文：第1章 【分球博弈】必死之题？：0 字，开头：（已停用，等它恢复）
 
 <details><summary>最近 30 天</summary>
 
 | 日期 | 正常 | 受限 | 有问题 |
 |---|---|---|---|
+| 2026-12-06 | 14/17 | 笔趣阁 biquge.tw、微风小说 wfxs.tw | 读小说 dxs.tw |
 | 2026-12-05 | 13/17 | 笔趣阁 biquge.tw、微风小说 wfxs.tw | 思兔 sto9.com、读小说 dxs.tw |
 | 2026-12-04 | 11/17 | 笔趣阁 biquge.tw、微风小说 wfxs.tw、天天看小说 ttks.tw、读小说 dxs.tw、101看书 101kks.com | 思兔 sto9.com |
 | 2026-12-03 | 12/17 | 笔趣阁 biquge.tw、微风小说 wfxs.tw、天天看小说 ttks.tw、读小说 dxs.tw、101看书 101kks.com | — |
