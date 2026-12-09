@@ -1,16 +1,18 @@
 {
   "https://101kks.com": {
-    "fail_streak": 0,
+    "fail_streak": 1,
     "disabled_by_bot": false,
     "blocked_streak": 1,
     "last_blocked": "2026-12-07",
     "last_block": "搜索：要在浏览器里人工验证（「Just a moment」）",
-    "name": "101看书 101kks.com"
+    "name": "101看书 101kks.com",
+    "last_fail": "2026-12-08",
+    "last_error": "搜索：搜到 0 本"
   },
   "https://m.dxs.tw": {
-    "fail_streak": 3,
+    "fail_streak": 4,
     "disabled_by_bot": true,
-    "last_fail": "2026-12-06",
+    "last_fail": "2026-12-08",
     "last_error": "正文：第1章 【分球博弈】必死之题？：0 字，开头：",
     "name": "读小说 dxs.tw",
     "blocked_streak": 3,
@@ -20,24 +22,24 @@
   "https://m.wfxs.tw": {
     "fail_streak": 0,
     "disabled_by_bot": false,
-    "blocked_streak": 7,
-    "last_blocked": "2026-12-07",
+    "blocked_streak": 8,
+    "last_blocked": "2026-12-08",
     "last_block": "搜索：网站拒绝访问（HTTP 403）",
     "name": "微风小说 wfxs.tw"
   },
   "https://ttks.tw": {
     "fail_streak": 0,
     "disabled_by_bot": false,
-    "blocked_streak": 1,
-    "last_blocked": "2026-12-07",
-    "last_block": "搜索：网站拒绝访问（HTTP 403）",
+    "blocked_streak": 2,
+    "last_blocked": "2026-12-08",
+    "last_block": "发现：网站拒绝访问（HTTP 403）",
     "name": "天天看小说 ttks.tw"
   },
   "https://www.biquge.tw": {
     "fail_streak": 0,
     "disabled_by_bot": false,
-    "blocked_streak": 7,
-    "last_blocked": "2026-12-07",
+    "blocked_streak": 8,
+    "last_blocked": "2026-12-08",
     "last_block": "搜索：网站拒绝访问（HTTP 403）",
     "name": "笔趣阁 biquge.tw"
   }
